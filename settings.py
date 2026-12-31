@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 DFD (dfdx047)
+
 WIDTH = 800
 HEIGHT = 600
 FPS = 60

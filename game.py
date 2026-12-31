@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 DFD (dfdx047)
+
 import pygame, random, time
 from settings import WIDTH, HEIGHT, FPS
 from player import Player
