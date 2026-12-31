@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 DFD (dfdx047)
+
 # button.py
 import pygame
 
